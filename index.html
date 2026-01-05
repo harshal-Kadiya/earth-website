@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+  <!-- Latest compiled and minified CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Latest compiled JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel='stylesheet' href='style.css'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body style='font-family: Jost;'>
+
+  <div class='h100vh container-fluid bg1'>
+    <nav class="navbar navbar-expand-sm">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="javascript:void(0)"><img src='img/Logo.png' class='h-50 w-50 mt-4 ms-5'></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse mt-4" id="mynavbar">
+          <div class='col-md-12 justify-content-end d-flex'>
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link text-success" href="index.html">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark" href="about.html">ABOUT</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark" href="service.html">SERVICE</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark" href="contact.html">CONTACT</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class='container mt-5 ffs'>
+      <h1 class='pt-5 text-center display-1 fw-medium clrg virat11' style='letter-spacing: 10px;' id='virat1'>EARTH</h1>
+      <p class='text-center fs-1 virat22' style='letter-spacing: 10px;' id='t2'>ENDLESS POTENTIAL</p>
+      <button class='d-block mx-auto bt1 t2' id='virat2'>EXPLORE</button>
+    </div>
+  </div>
+
+  <div class='container-fluid mt-5 ffs'>
+    <div class='col-11 col-md-11 mx-auto row'>
+      <div class='col-md-4 col-sm-4 mt-5'><img src='img/2nd.png' class='img-fluid h600'>
+        <p class='fw-bold fs-4 pt-4 virat33' id='t3'>Web Design</p>
+        <p class='virat44'>Custom web design for small businesses, we help you capture new audiences and increase your
+          sales.
+        </p>
+      </div>
+      <div class='col-md-4 col-sm-4 mt-5'><img src='img/3rd.png' class='img-fluid h600'>
+        <p class='fw-bold fs-4 pt-4' id='p1'>Graphic Design</p>
+        <p id='p2'>Logos, merchandise and more. Anyone can create nice graphics. We think it’s better to create
+          memorable ones.
+        </p>
+      </div>
+      <div class='col-md-4 col-sm-4 mt-5'><img src='img/4th.png' class='img-fluid h600'>
+        <p class='fw-bold fs-4 pt-4' id='p3'>Content Creation</p>
+        <p id='p4'>Want to attract people to your website? You have to have the best content in the world. That’s what
+          we do.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="offcanvas offcanvas-end" id="demo">
+    <div class="offcanvas-header">
+      <h3 class="offcanvas-title">Planet Earth</h3>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <span class='d-block'>Use the template as-is or try different </span>
+      <span class='d-block'>colors and fonts from the options below.</span>
+      <div class='mt-5'>
+        <h6>Try Other Fonts</h6>
+        <div class='mt-2 col-11 mx-auto row'>
+          <div class='col-3'><button class='aa' onclick="change1()">Aa</button></div>
+          <div class='col-3'><button class='aa' onclick="change2()">Aa</button></div>
+          <div class='col-3'><button class='aa' onclick="change3()">Aa</button></div>
+          <div class='col-3'><button class='aa' onclick="change4()">Aa</button></div>
+        </div>
+        <div class='mt-2 col-11 mx-auto row'>
+          <div class='col-3'><button class='aa' onclick="change5()">Aa</button></div>
+          <div class='col-3'><button class='aa' onclick="change6()">Aa</button></div>
+          <div class='col-3'><button class='aa' onclick="change7()">Aa</button></div>
+          <div class='col-3'><button class='aa' onclick="change8()">Aa</button></div>
+        </div>
+        <div class='mt-2 col-11 mx-auto row'>
+          <div class='col-3'><button class='aa' onclick="change9()">Aa</button></div>
+          <div class='col-3'></div>
+          <div class='col-3'></div>
+          <div class='col-3'></div>
+        </div>
+      </div>
+
+      <div style='height: 2px; width: 90%;'>
+        <hr>
+      </div>
+      <div class='mt-5'>
+        <h6>Try Other Colors</h6>
+        <div class='mt-2 col-11 mx-auto row'>
+          <div class='col-3'><button class='aa row' onclick="color1()">
+              <div class='r a col-md-6 mt-1'></div>
+              <div class='r b col-md-6 mt-1 ms-2'></div>
+
+            </button></div>
+          <div class='col-3'><button class='aa row' onclick="color2()">
+              <div class='r c col-md-6 mt-1'></div>
+              <div class='r d col-md-6 mt-1 ms-2'></div>
+            </button></div>
+          <div class='col-3'><button class='aa row' onclick="color3()">
+              <div class='r e col-md-6 mt-1'></div>
+              <div class='r f col-md-6 mt-1 ms-2'></div>
+            </button></div>
+          <div class='col-3'><button class='aa row' onclick="color4()">
+              <div class='r g col-md-6 mt-1'></div>
+              <div class='r h col-md-6 mt-1 ms-2'></div>
+            </button></div>
+        </div>
+        <div class='mt-2 col-11 mx-auto row'>
+          <div class='col-3'><button class='aa row' onclick="color5()">
+              <div class='r i col-md-6 mt-1'></div>
+              <div class='r j col-md-6 mt-1 ms-2'></div>
+            </button></div>
+          <div class='col-3'><button class='aa row' onclick="color6()">
+              <div class='r k col-md-6 mt-1'></div>
+              <div class='r l col-md-6 mt-1 ms-2'></div>
+            </button></div>
+          <div class='col-3'><button class='aa row' onclick="color7()">
+              <div class='r m col-md-6 mt-1'></div>
+              <div class='r n col-md-6 mt-1 ms-2'></div>
+            </button></div>
+          <div class='col-3'><button class='aa row' onclick="color8()">
+              <div class='r o col-md-6 mt-1'></div>
+              <div class='r p col-md-6 mt-1 ms-2'></div>
+            </button></div>
+        </div>
+        <div class='mt-2 col-11 mx-auto row'>
+          <div class='col-3'><button class='aa row' onclick="color9()">
+              <div class='r q col-md-6 mt-1'></div>
+              <div class='r s col-md-6 mt-1 ms-2'></div>
+            </button></div>
+          <div class='col-3'><button class='aa row' onclick="color10()">
+              <div class='r t col-md-6 mt-1'></div>
+              <div class='r u col-md-6 mt-1 ms-2'></div>
+            </button></div>
+          <div class='col-3'><button class='aa row' onclick="color11()">
+              <div class='r v col-md-6 mt-1'></div>
+              <div class='r x col-md-6 mt-1 ms-2'></div>
+            </button></div>
+          <div class='col-3'></div>
+        </div>
+      </div>
+      <button class="btn btn-primary w90 position-absolute bottom-0 mb-5" type="button">Buy Now</button>
+      <button class="btn border-primary w90 position-absolute bottom-0 learn" type="button">Learn how to use this
+        template</button>
+    </div>
+  </div>
+
+  <!-- Button to open the offcanvas sidebar -->
+  <button class="btn btn-light position-fixed top-50 end-0 h50 off" type="button" data-bs-toggle="offcanvas"
+    data-bs-target="#demo">
+    <i class="fa-solid fa-palette off"></i> <span>Customize</span>
+  </button>
+
+
+  <div class='container mt-5 ffs'>
+    <div class='col-10 mx-auto row'>
+      <div class='col-md-6 align-content-center'>
+        <p class='fw-bold fs-2' id='p5'>ABOUT US</p>
+        <p id='p6'>I made it so it is super easy to update and so that it flows perfectly with my tutorials. Lots of
+          love and
+          hundreds of hours went into making it. I hope you love it as much as I do. I wish you the best of luck with
+          your business, enjoy the adventure.</p>
+      </div>
+      <div class='col-md-6'>
+        <img src='img/mount.jpg' class='img-fluid mt-5'>
+      </div>
+    </div>
+  </div>
+
+  <div class='mt-5 bg2 hb ffs'>
+    <div class='text-center pt-5'>
+      <h1 class='pt-5 clrg' id='virat3'>TALK TO US</h1>
+      <div class='col-5 mx-auto pt-3'>
+        <p class='fs-6' id='p8'>Have any questions? We are always open to talk about your business, new projects,
+          creative
+          opportunities and how
+          we can help you.</p>
+        <button class='bt2 mt-3' id='virat4'>GET IN TOUCH</button>
+      </div>
+    </div>
+  </div>
+
+  <div class='container ffs'>
+    <div class='col-11 mx-auto h100 row'>
+      <div class='col-md-4 h-100 align-content-center text-center'>
+        <span><a href='index.html'>Home</a></span>
+        <span class='ps-2 '><a href='about.html'>About</a></span>
+        <span class='ps-2 '><a href='service.html'>Services</a></span>
+        <span class='ps-2 '><a href='contact.html'>Contact</a></span>
+      </div>
+      <div class='col-md-4 h-100'>
+        <img src='img/Logo.png' class='img-fluid d-flex mx-auto mt-4'></a>
+      </div>
+      <div class='col-md-4 h-100 align-content-center text-center'>
+        <p>©2022 Earth. All right reserved.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+
+    let v1 = document.querySelector('#virat1');
+    let v2 = document.querySelector('#virat2');
+    let v3 = document.querySelector('#virat3');
+    let v4 = document.querySelector('#virat4');
+
+
+
+    function color1() {
+      v1.style.color = "#74a84a"
+      v2.backgroundColor = "#74a84a"
+      v3.style.color = "#74a84a"
+      v4.backgroundColor = "#74a84a"
+    }
+
+    function color2() {
+      v1.style.color = "#0067ff"
+      v2.style.backgroundColor = "#0067ff"
+      v3.style.color = "#0067ff"
+      v4.backgroundColor = "#0067ff"
+    }
+    function color3() {
+      v1.style.color = "#54b43"
+      v2.backgroundColor = "#54b435"
+      v3.style.color = "#54b435"
+      v4.backgroundColor = "#54b435"
+    }
+    function color4() {
+      v1.style.color = "#dd183b"
+      v2.style.backgroundColor = "#dd183b"
+      v3.style.color = "#dd183b"
+      v4.style.backgroundColor = "#dd183b"
+    }
+    function color5() {
+      v1.style.color = "#fb5fab"
+      v2.style.backgroundColor = "#fb5fab"
+      v3.style.color = "#fb5fab"
+      v4.style.backgroundColor = "#fb5fab"
+    }
+    function color6() {
+      v1.style.color = "#ff6210"
+      v2.style.backgroundColor = "#ff6210"
+      v3.style.color = "#ff6210"
+      v4.style.backgroundColor = "#ff6210"
+    }
+    function color7() {
+      v1.style.color = "#6528f7"
+      v2.style.backgroundColor = "#6528f7"
+      v3.style.color = "#6528f7"
+      v4.style.backgroundColor = "#6528f7"
+    }
+    function color8() {
+      v1.style.color = "#fd9800"
+      v2.style.backgroundColor = "#fd9800"
+      v3.style.color = "#fd9800"
+      v4.style.backgroundColor = "#fd9800"
+    }
+    function color9() {
+      v1.style.color = "#1b9c85"
+      v2.style.backgroundColor = "#1b9c85"
+      v3.style.color = "#1b9c85"
+      v4.style.backgroundColor = "#1b9c85"
+    }
+    function color10() {
+      v1.style.color = "#dca54a"
+      v2.style.backgroundColor = "#dca54a"
+      v3.style.color = "#dca54a"
+      v4.style.backgroundColor = "#dca54a"
+    }
+    function color11() {
+      v1.style.color = "#3aa6b9"
+      v2.style.backgroundColor = "#3aa6b9"
+      v3.style.color = "#3aa6b9"
+      v4.style.backgroundColor = "#3aa6b9"
+    }
+
+
+    function changeFontFamily(font) {
+            let fs = document.querySelectorAll('.ffs');
+
+            fs.forEach(f => {
+                f.style.fontFamily = font;
+            });
+        }
+
+        function change1() { changeFontFamily("Arial"); }
+        function change2() { changeFontFamily("Impact"); }
+        function change3() { changeFontFamily("Georgia"); }
+        function change4() { changeFontFamily("Geneva"); }
+        function change5() { changeFontFamily("Verdana"); }
+        function change6() { changeFontFamily("cursive"); }
+        function change7() { changeFontFamily("monospace"); }
+        function change8() { changeFontFamily("Lucida Sans"); }
+        function change9() { changeFontFamily("Gill Sans"); }
+
+
+    // let fffs1 = document.querySelector('.ffs')[0];
+    // let fffs2 = document.querySelector('.ffs')[1];
+    // let fffs3 = document.querySelector('.ffs')[2];
+    // let fffs4 = document.querySelector('.ffs')[3];
+    // let fffs5 = document.querySelector('.ffs')[4];
+
+    // function change1() {
+    //   fffs1.style.fontFamily = "Arial"
+    //   fffs2.style.fontFamily = "Arial"
+    //   fffs3.style.fontFamily = "Arial"
+    //   fffs4.style.fontFamily = "Arial"
+    //   fffs5.style.fontFamily = "Arial"
+    // }
+
+    // function change2() {
+    //   fffs1.style.fontFamily = "Impact"
+    //   fffs2.style.fontFamily = "Impact"
+    //   fffs3.style.fontFamily = "Impact"
+    //   fffs4.style.fontFamily = "Impact"
+    //   fffs5.style.fontFamily = "Impact"
+    // }
+
+    // function change3() {
+    //   fffs1.style.fontFamily = "Georgia"
+    //   fffs2.style.fontFamily = "Georgia"
+    //   fffs3.style.fontFamily = "Georgia"
+    //   fffs4.style.fontFamily = "Georgia"
+    //   fffs5.style.fontFamily = "Georgia"
+    // }
+
+    // function change4() {
+    //   fffs1.style.fontFamily = "Geneva"
+    //   fffs2.style.fontFamily = "Geneva"
+    //   fffs3.style.fontFamily = "Geneva"
+    //   fffs4.style.fontFamily = "Geneva"
+    //   fffs5.style.fontFamily = "Geneva"
+    // }
+
+    // function change5() {
+    //   fffs1.style.fontFamily = "Verdana"
+    //   fffs2.style.fontFamily = "Verdana"
+    //   fffs3.style.fontFamily = "Verdana"
+    //   fffs4.style.fontFamily = "Verdana"
+    //   fffs5.style.fontFamily = "Verdana"
+    // }
+    // function change6() {
+    //   fffs1.style.fontFamily = "cursive"
+    //   fffs2.style.fontFamily = "cursive"
+    //   fffs3.style.fontFamily = "cursive"
+    //   fffs4.style.fontFamily = "cursive"
+    //   fffs5.style.fontFamily = "cursive"
+    // }
+    // function change7() {
+    //   fffs1.style.fontFamily = "monospace"
+    //   fffs2.style.fontFamily = "monospace"
+    //   fffs3.style.fontFamily = "monospace"
+    //   fffs4.style.fontFamily = "monospace"
+    //   fffs5.style.fontFamily = "monospace"
+    // }
+    // function change8() {
+    //   fffs1.style.fontFamily = "Lucida Sans"
+    //   fffs2.style.fontFamily = "Lucida Sans"
+    //   fffs3.style.fontFamily = "Lucida Sans"
+    //   fffs4.style.fontFamily = "Lucida Sans"
+    //   fffs5.style.fontFamily = "Lucida Sans"
+    // }
+    // function change9() {
+    //   fffs1.style.fontFamily = "Gill Sans"
+    //   fffs2.style.fontFamily = "Gill Sans"
+    //   fffs3.style.fontFamily = "Gill Sans"
+    //   fffs4.style.fontFamily = "Gill Sans"
+    //   fffs5.style.fontFamily = "Gill Sans"
+    // }
+
+  </script>
+
+
+</body>
+
+</html>
